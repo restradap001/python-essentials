@@ -42,6 +42,9 @@
 		"vscode": {
 			"extensions": [
 				"GitHub.copilot-chat",
+				"ms-ossdata.vscode-pgsql",
+				"ms-toolsai.datawrangler",
+				"ms-toolsai.jupyter",
 				"ms-vsliveshare.vsliveshare",
 				"vscode-icons-team.vscode-icons"
 			]
